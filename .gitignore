@@ -29,4 +29,9 @@ go.work.sum
 
 # Editor/IDE
 # .idea/
-# .vscode/
+.vscode/
+
+.playwright-mcp/
+nopeek.db
+
+.claude/
